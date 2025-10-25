@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Login</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">Online Tuition Platform</div>
+    </div>
+    <div class="nav-right">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="signup.html">Signup</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <form id="loginForm" class="form-card">
+      <h2>Login Into Your Account</h2>
+      <input id="loginEmail" class="input" type="email" placeholder="Email" required>
+      <input id="loginPassword" class="input" type="password" placeholder="Password" required>
+      <button type="submit" class="submit-btn">Login</button>
+      <p class="center" style="margin-top:12px;">Don't have an account? <a href="signup.html">Signup</a></p>
+    </form>
+  </main>
+
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

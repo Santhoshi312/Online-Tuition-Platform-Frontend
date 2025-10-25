@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Student Dashboard</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <div class="logo">Online Tuition Platform</div>
+    </div>
+    <div class="nav-right">
+      <a class="nav-link" href="index.html">Home</a>
+      <button class="logout-btn">Logout</button>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="header-row">
+      <div class="welcome" id="welcomeMsg">Welcome, Student</div>
+      <button id="profileBtn" class="profile-btn">Profile</button>
+    </div>
+
+    <div id="studentProfile" class="profile-card"></div>
+
+    <div class="section-title">Available Tutors</div>
+    <div class="grid" id="tutorList"></div>
+
+    <div class="section-title">Registered Tutors</div>
+    <div class="grid" id="registeredTutors"></div>
+  </div>
+
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
